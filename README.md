@@ -19,5 +19,5 @@ Both are built for real users and covered by offline tests.
 | Project | What it does |
 |---|---|
 | 🌐 [**AvtoHata website**](https://avtohata.com.ua) ([code](https://github.com/Oleksii234/avtokhata-site)) | Landing page for the same shop |
-| 💶 [**Robota**](https://github.com/Oleksii234/robota) | Offline phone app tracking delivery earnings and fuel costs |
+| 🛵 [**Robota**](https://oleksii234.github.io/robota/) ([code](https://github.com/Oleksii234/robota)) | Handy for couriers: shifts, refuelling, fleet fee and real income — an offline phone app |
 | ⛽ [**Tankování**](https://github.com/Oleksii234/tankovani) | Offline fuel log for two cars |
