@@ -5,6 +5,8 @@ Computer Science student at the **University of Ostrava** 🇨🇿
 I build **Telegram bots for small businesses**: customers write in the messenger they already use, and the owner
 gets requests, bookings and reminders without learning a new system.
 
+📩 **Need a bot?** Examples, prices and a request form: [@bots_by_oleksii_bot](https://t.me/bots_by_oleksii_bot) (Ukrainian, Russian, Czech, English)
+
 ## Telegram bots
 
 | Project | What it does | Stack |
